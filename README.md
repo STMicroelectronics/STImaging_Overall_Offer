@@ -1,5 +1,7 @@
 ## STImaging_Overall_Offer
 
+![banner](images/STImaging_GitHub_banner.jpg)
+
 ### Overview
 
 Welcome to the STMicroelectronics **Imaging Sensors Open-Source Hub**.
