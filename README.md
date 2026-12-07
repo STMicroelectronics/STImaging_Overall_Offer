@@ -20,14 +20,56 @@ This software offering is the ideal complement to our [imaging evaluation hardwa
 
 This repository contains only a README.md file that lists the repositories comprising the **ST Imaging software offering on GitHub**.
 
-| Repository | Description |
-|--- | --- |
-| [vgxy61-linux-driver](https://github.com/STMicroelectronics/vgxy61-linux-driver) | Linux driver for vgxy61. Automotive HDR Global Shutter 2.3Mp with 3.2um pixel and iBGA. |
-| [vd55g0-linux-driver](https://github.com/STMicroelectronics/vd55g0-linux-driver) | Linux driver for vd55g0. Compact and high-sensitivity 0.38 megapixel monochrome global shutter image sensor. |
-| [vd56g3-linux-driver](https://github.com/STMicroelectronics/vd56g3-linux-driver) | Linux driver for vd56g3. Compact and high-sensitivity 1.53 megapixel global shutter image sensor. |
-| [vd55g1-linux-driver](https://github.com/STMicroelectronics/vd55g1-linux-driver) | Linux kernel driver for vd55g1. A tiny, smart, low power, 800 x 700, global shutter image sensor. |
-| [vd1943-linux-driver](https://github.com/STMicroelectronics/vd1943-linux-driver) | Linux driver for vd1943. Feature-rich 5MP RGB-IR image sensor with dual global and rolling shutter. |
-| [libcamera](https://github.com/STMicroelectronics/libcamera) | ST BrightSense cameras support for Raspberry Pi libcamera. |
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Product</th>
+      <th colspan="2"><img src="images/icons/linux_icon.png" height="16em" alt="Linux"> Linux</th>
+      <th colspan="2"><img src="images/icons/stm32_icon.svg" height="16em" alt="STM32"> MCU </th>
+      <th rowspan="2">Description</th>
+    </tr>
+    <tr>
+      <th>Drivers</th>
+      <th>Applications</th>
+      <th>Drivers</th>
+      <th>Applications</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>vgxy61</td>
+      <td><a href="https://github.com/STMicroelectronics/vgxy61-linux-driver">Driver</a></td>
+      <td rowspan="5"><a href="https://github.com/STMicroelectronics/libcamera">Libcamera</a></td>
+      <td rowspan="2"></td>
+      <td rowspan="2"></td>
+      <td>Automotive HDR Global Shutter 2.3Mp with 3.2um pixel and iBGA.</td>
+    </tr>
+    <tr>
+      <td>vd55g0</td>
+      <td><a href="https://github.com/STMicroelectronics/vd55g0-linux-driver">Driver</a></td>
+      <td>Compact and high-sensitivity 0.38 megapixel monochrome global shutter image sensor.</td>
+    </tr>
+    <tr>
+      <td>vd56g3</td>
+      <td><a href="https://github.com/STMicroelectronics/vd56g3-linux-driver">Driver</a></td>
+      <td><a href="https://github.com/STMicroelectronics/vd56g3-mcu-driver">Driver</a></td>
+      <td rowspan="3"><a href="https://github.com/STMicroelectronics/brightsense-stm32n6dk-fmw">N6 Firmware</a><br/><a href="https://github.com/STMicroelectronics/mcu-img-sensor">img_sensor&nbsp;API</a></td>
+      <td> Compact and high-sensitivity 1.53 megapixel global shutter image sensor.</td>
+    </tr>
+    <tr>
+      <td>vd55g1</td>
+      <td><a href="https://github.com/STMicroelectronics/vd55g1-linux-driver">Driver</a></td>
+      <td><a href="https://github.com/STMicroelectronics/vd55g1-mcu-driver">Driver</a></td>
+      <td>A tiny, smart, low power, 800 x 700, global shutter image sensor.</td>
+    </tr>
+    <tr>
+      <td>vd1943</td>
+      <td><a href="https://github.com/STMicroelectronics/vd1943-linux-driver">Driver</a></td>
+      <td><a href="https://github.com/STMicroelectronics/vd1943-mcu-driver">Driver</a></td>
+      <td>Feature-rich 5MP RGB-IR image sensor with dual global and rolling shutter.</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Get Started
 
